@@ -379,3 +379,13 @@ If you use AllenNLP in your research, please cite [AllenNLP: A Deep Semantic Nat
 AllenNLP is an open-source project backed by [the Allen Institute for Artificial Intelligence (AI2)](https://allenai.org/).
 AI2 is a non-profit institute with the mission to contribute to humanity through high-impact AI research and engineering.
 To learn more about who specifically contributed to this codebase, see [our contributors](https://github.com/allenai/allennlp/graphs/contributors) page.
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：allenai/allennlp（已归档，末次提交 2022-11）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：NLP 深度学习全栈框架的保存样本：数据管线、训练循环、模型注册与可复现实验配置的完整工程化实现；按「已定格上游」口径研究
