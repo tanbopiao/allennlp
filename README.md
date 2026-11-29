@@ -389,3 +389,5 @@ To learn more about who specifically contributed to this codebase, see [our cont
 - 上游：allenai/allennlp（已归档，末次提交 2022-11）
 - 许可：Apache-2.0（归外，可按许可对外服务）
 - 保存定位：NLP 深度学习全栈框架的保存样本：数据管线、训练循环、模型注册与可复现实验配置的完整工程化实现；按「已定格上游」口径研究
+- 保存价值：NLP 全栈框架样本：注册器模式与实验配置化的工程参照
+- 利用方案：深读（注册器与配置系统）；考题已提炼
