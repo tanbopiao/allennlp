@@ -1,4 +1,5 @@
 <div align="center">
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
     <br>
     <img src="https://raw.githubusercontent.com/allenai/allennlp/main/docs/img/allennlp-logo-dark.png" width="400"/>
     <p>
@@ -391,3 +392,18 @@ To learn more about who specifically contributed to this codebase, see [our cont
 - 保存定位：NLP 深度学习全栈框架的保存样本：数据管线、训练循环、模型注册与可复现实验配置的完整工程化实现；按「已定格上游」口径研究
 - 保存价值：NLP 全栈框架样本：注册器模式与实验配置化的工程参照
 - 利用方案：深读（注册器与配置系统）；考题已提炼
+
+
+## FAQ
+
+**What is allennlp?**
+allennlp is a community preservation fork of [allennlp](allenai/allennlp) maintained by the tanbopiao preservation network, kept aligned with the network's curation standard and actively maintained.
+
+**How does this relate to the upstream project?**
+All credit for the original project belongs to the upstream authors. This repository preserves their work with attribution and license intact, and adds ongoing maintenance on top; it is not affiliated with or endorsed by the upstream project.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**What license does it use?**
+The upstream license is preserved as-is (see LICENSE).
